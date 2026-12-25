@@ -1,3 +1,3 @@
 # enfipro-registry
 
-enfiproV3 cihaz kayıt listesi (Ed25519 imzalı; yalnız parmak izi özetleri ve durum) ve cihaza özel lisans dosyaları (parmak izine bağlı).
+enfiproV3 cihaz kayıt listesi. İmzalı (Ed25519); yalnız parmak izi özetleri ve durum. Lisans dosyası bu depoda tutulmaz. Cihazlar listeyi güncelleme anahtarıyla okur ve imzayı doğrular.
